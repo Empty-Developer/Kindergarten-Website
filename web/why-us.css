@@ -1,0 +1,46 @@
+.content-text {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.col {
+    padding: 50px 50px 60px;
+    background-color: #165BB0;
+    border-radius: 30px;
+    border: 2px solid transparent;
+    transition: all .50s ease;
+    margin-bottom: 60px;
+}
+
+.col h3 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #FFA400;;
+    margin-bottom: 15px;
+}
+
+.col h4 {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 30px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.col p {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.s-button {
+    display: inline-block;
+    padding: 11px 22px;
+    color: white;
+    background-color: #FFA400;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 500;
+}

@@ -1,0 +1,44 @@
+.end-footer {
+    padding: 80px 19% 70px;
+    background-color: #FFA400;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.end-footer h3 {
+    color: #165BB0;
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.end-footer p {
+    color: white;
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+.end-footer i {
+    height: 40px;
+    width: 40px;
+    background-color: white;
+    color: #FFA400;
+    border: 2px solid white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    border-radius: 100%;
+    margin: 0 9px;
+    transition: all ease .50s;
+}
+
+.end-footer i:hover {
+    transform: translateY(-5px);
+    background: transparent;
+    border: 2px solid #165BB0;
+    color: #165BB0;
+}
